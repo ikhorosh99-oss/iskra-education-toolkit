@@ -1,0 +1,13 @@
+{
+  "name": "iskra-education-toolkit",
+  "version": "0.1.0",
+  "description": "Exact, dependency-free numeric answer validation for educational software.",
+  "type": "module",
+  "exports": "./src/index.mjs",
+  "scripts": {"test": "node --test"},
+  "engines": {"node": ">=20"},
+  "license": "AGPL-3.0-only",
+  "author": "Ivan Khorosh",
+  "repository": {"type": "git", "url": "https://github.com/ikhorosh99-oss/iskra-education-toolkit.git"},
+  "private": true
+}
